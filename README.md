@@ -101,18 +101,7 @@ A classroom attendance application that uses multi-face recognition to simplify 
 
 ---
 
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BhavanaMannam&show_icons=true&theme=default&hide_border=true" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BhavanaMannam&theme=default&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BhavanaMannam&layout=compact&theme=default&hide_border=true" />
-</p>
-
----
 
 ## 📫 Connect With Me
 
